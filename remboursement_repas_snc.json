@@ -2462,9 +2462,10 @@
       "prix": 17.9,
       "frais": 0.42,
       "reduc": 0.49,
-      "paye": 0,
+      "paye": 17.83,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 17.83
     }
   ],
   "participants": [
