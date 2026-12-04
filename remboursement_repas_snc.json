@@ -2476,9 +2476,10 @@
       "prix": 10.9,
       "frais": 0.5,
       "reduc": 0.31,
-      "paye": 0,
+      "paye": 11.09,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 11.09
     },
     {
       "id": "mx8s841c6699k",
