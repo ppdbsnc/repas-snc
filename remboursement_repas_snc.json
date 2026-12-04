@@ -2466,6 +2466,71 @@
       "creditUtilise": 0,
       "payeur": "",
       "payeManual": 17.83
+    },
+    {
+      "id": "mx8s841c54hnh",
+      "date": "2026-12-04",
+      "nom": "Abdou",
+      "resto": "Gyraya",
+      "plat": "2 L'Original Poulet mariné, Medium",
+      "prix": 10.9,
+      "frais": 0.5,
+      "reduc": 0.31,
+      "paye": 0,
+      "creditUtilise": 0,
+      "payeur": ""
+    },
+    {
+      "id": "mx8s841c6699k",
+      "date": "2026-12-04",
+      "nom": "Haroune",
+      "resto": "Gyraya",
+      "plat": "1 Gyraya Tirokafteri, Poulet mariné, Olives, Poivrons, Frites, Origan",
+      "prix": 5.95,
+      "frais": 0.5,
+      "reduc": 0.31,
+      "paye": 0,
+      "creditUtilise": 0,
+      "payeur": ""
+    },
+    {
+      "id": "mx8s841cwlfen",
+      "date": "2026-12-04",
+      "nom": "Nicolas",
+      "resto": "Gyraya",
+      "plat": "1 Maxi Gyraya Chili spicy, Poulet mariné, Aubergines, Poivrons, Grenade, Huile olive",
+      "prix": 7.95,
+      "frais": 0.5,
+      "reduc": 0.31,
+      "paye": 0,
+      "creditUtilise": 0,
+      "payeur": ""
+    },
+    {
+      "id": "mx8s841c7arka",
+      "date": "2026-12-04",
+      "nom": "Hervé",
+      "resto": "Gyraya",
+      "plat": "1 L'Original Poulet crispy, Medium",
+      "prix": 5.45,
+      "frais": 0.5,
+      "reduc": 0.31,
+      "paye": 0,
+      "creditUtilise": 0,
+      "payeur": ""
+    },
+    {
+      "id": "mx8s841cgxmrj",
+      "date": "2026-12-04",
+      "nom": "Sébastien",
+      "resto": "Gyraya",
+      "plat": "1 L'Original Falafel, Medium",
+      "prix": 5.45,
+      "frais": 0.5,
+      "reduc": 0.31,
+      "paye": 0,
+      "creditUtilise": 0,
+      "payeur": ""
     }
   ],
   "participants": [
