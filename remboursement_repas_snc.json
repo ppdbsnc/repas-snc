@@ -2517,9 +2517,10 @@
       "prix": 5.45,
       "frais": 0.5,
       "reduc": 0.31,
-      "paye": 0,
+      "paye": 5.64,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 5.64
     },
     {
       "id": "mx8s841cgxmrj",
