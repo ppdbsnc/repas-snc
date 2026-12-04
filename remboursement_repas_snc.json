@@ -2489,9 +2489,10 @@
       "prix": 5.95,
       "frais": 0.5,
       "reduc": 0.31,
-      "paye": 0,
+      "paye": 6.14,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 6.14
     },
     {
       "id": "mx8s841cwlfen",
