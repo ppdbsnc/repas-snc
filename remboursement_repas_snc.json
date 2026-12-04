@@ -2422,9 +2422,10 @@
       "prix": 8.7,
       "frais": 0.42,
       "reduc": 0.49,
-      "paye": 0,
+      "paye": 8.63,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 8.63
     },
     {
       "id": "mx7dsga6ontoo",
