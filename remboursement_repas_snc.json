@@ -2505,9 +2505,10 @@
       "prix": 7.95,
       "frais": 0.5,
       "reduc": 0.31,
-      "paye": 0,
+      "paye": 8.14,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 8.14
     },
     {
       "id": "mx8s841c7arka",
