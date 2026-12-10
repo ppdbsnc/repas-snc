@@ -2588,9 +2588,10 @@
       "prix": 5.95,
       "frais": 0.36,
       "reduc": 1.25,
-      "paye": 0,
+      "paye": 5.06,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 5.06
     },
     {
       "id": "mxhg70iaw6wkw",
