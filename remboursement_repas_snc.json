@@ -2666,7 +2666,7 @@
     {
       "id": "mxisxj6p3nlug",
       "date": "2026-12-11",
-      "nom": "Senni",
+      "nom": "Sény",
       "resto": "Ladess",
       "plat": "Kebab Salade, Mayonnaise, Ketchup, Frites",
       "prix": 8.32,
@@ -2745,6 +2745,7 @@
     "Diana",
     "Mohammed",
     "Angela",
-    "Senni"
+    "Senni",
+    "Sény"
   ]
 }
