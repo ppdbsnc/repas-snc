@@ -2741,8 +2741,8 @@
       "prix": 5.95,
       "frais": 0.75,
       "reduc": 0.26,
-      "paye": 0,
-      "creditUtilise": 12.22,
+      "paye": 12.22,
+      "creditUtilise": 0,
       "payeur": ""
     },
     {
