@@ -2714,9 +2714,10 @@
       "prix": 7.77,
       "frais": 0.36,
       "reduc": 0.35,
-      "paye": 20,
+      "paye": 7.78,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 7.78
     },
     {
       "id": "mxisxj6pcvzh5",
@@ -2820,9 +2821,10 @@
       "prix": 5.45,
       "frais": 0.75,
       "reduc": 0.26,
-      "paye": 0,
+      "paye": 5.94,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 5.94
     },
     {
       "id": "mxrelw9mr6ndz",
