@@ -2956,9 +2956,10 @@
       "prix": 4.45,
       "frais": 0.67,
       "reduc": 0.22,
-      "paye": 0,
+      "paye": 4.9,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 4.9
     }
   ],
   "participants": [
