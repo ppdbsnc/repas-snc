@@ -2796,9 +2796,10 @@
       "prix": 5.45,
       "frais": 0.75,
       "reduc": 0.26,
-      "paye": 0,
+      "paye": 5.94,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 5.94
     },
     {
       "id": "mxrelw9m9q0of",
@@ -2809,9 +2810,10 @@
       "prix": 5.45,
       "frais": 0.75,
       "reduc": 0.26,
-      "paye": 0,
+      "paye": 5.94,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 5.94
     },
     {
       "id": "mxrelw9m0pia9",
@@ -2904,9 +2906,10 @@
       "prix": 4.45,
       "frais": 0.67,
       "reduc": 0.22,
-      "paye": 0,
+      "paye": 4.9,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 4.9
     },
     {
       "id": "mxsskoi02iyie",
@@ -2917,9 +2920,10 @@
       "prix": 4.45,
       "frais": 0.67,
       "reduc": 0.22,
-      "paye": 0,
+      "paye": 4.9,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 4.9
     },
     {
       "id": "mxsskoi0ci05g",
@@ -2930,9 +2934,10 @@
       "prix": 4.45,
       "frais": 0.67,
       "reduc": 0.22,
-      "paye": 0,
+      "paye": 4.9,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 4.9
     },
     {
       "id": "mxsskoi00jmpu",
@@ -2943,9 +2948,10 @@
       "prix": 4.45,
       "frais": 0.67,
       "reduc": 0.22,
-      "paye": 0,
+      "paye": 4.9,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 4.9
     },
     {
       "id": "mxsskoi0e9gjx",
