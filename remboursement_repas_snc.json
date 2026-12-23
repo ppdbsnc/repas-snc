@@ -2783,9 +2783,10 @@
       "prix": 5.95,
       "frais": 0.75,
       "reduc": 0.26,
-      "paye": 0,
+      "paye": 6.44,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 6.44
     },
     {
       "id": "mxrelw9mfnrj4",
@@ -2880,7 +2881,7 @@
       "prix": 4.45,
       "frais": 0.67,
       "reduc": 0.22,
-      "paye": 5.78,
+      "paye": 4.9,
       "creditUtilise": 0,
       "payeur": ""
     },
@@ -2893,9 +2894,10 @@
       "prix": 8.9,
       "frais": 0.67,
       "reduc": 0.22,
-      "paye": 0,
+      "paye": 9.35,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 9.35
     },
     {
       "id": "mxsskoi029kgv",
@@ -2966,6 +2968,98 @@
       "creditUtilise": 0,
       "payeur": "",
       "payeManual": 4.9
+    },
+    {
+      "id": "my00j0njf93kt",
+      "date": "2026-12-23",
+      "nom": "Haroune",
+      "resto": "Baba Bey",
+      "plat": "Americain, salade, tomate, olive vert, noir, andalouse",
+      "prix": 12.5,
+      "frais": 0.86,
+      "reduc": 0.49,
+      "paye": 12.87,
+      "creditUtilise": 0,
+      "payeur": "",
+      "payeManual": 12.87
+    },
+    {
+      "id": "my00j0njo7ed6",
+      "date": "2026-12-23",
+      "nom": "Hervé",
+      "resto": "Baba Bey",
+      "plat": "Americain, salade, olive noir, mayonnaise",
+      "prix": 12.5,
+      "frais": 0.86,
+      "reduc": 0.49,
+      "paye": 0,
+      "creditUtilise": 0,
+      "payeur": ""
+    },
+    {
+      "id": "my00j0nj472ka",
+      "date": "2026-12-23",
+      "nom": "Sébastien",
+      "resto": "Baba Bey",
+      "plat": "Americain, salade, oignon, olive noir, algérienne",
+      "prix": 12.5,
+      "frais": 0.86,
+      "reduc": 0.49,
+      "paye": 0,
+      "creditUtilise": 0.88,
+      "payeur": ""
+    },
+    {
+      "id": "my00j0njrs25m",
+      "date": "2026-12-23",
+      "nom": "Olivier",
+      "resto": "Baba Bey",
+      "plat": "Kofte, salade, tomate, algérienne",
+      "prix": 10.5,
+      "frais": 0.86,
+      "reduc": 0.49,
+      "paye": 0,
+      "creditUtilise": 0,
+      "payeur": ""
+    },
+    {
+      "id": "my00j0njswk00",
+      "date": "2026-12-23",
+      "nom": "Nicolas",
+      "resto": "Baba Bey",
+      "plat": "Kafteji",
+      "prix": 10.5,
+      "frais": 0.86,
+      "reduc": 0.49,
+      "paye": 0,
+      "creditUtilise": 0,
+      "payeur": ""
+    },
+    {
+      "id": "my00j0njvdykl",
+      "date": "2026-12-23",
+      "nom": "Oussama",
+      "resto": "Baba Bey",
+      "plat": "Kafteji",
+      "prix": 10.5,
+      "frais": 0.86,
+      "reduc": 0.49,
+      "paye": 0,
+      "creditUtilise": 0,
+      "payeur": ""
+    },
+    {
+      "id": "my00j0nj3w69s",
+      "date": "2026-12-23",
+      "nom": "Abdou",
+      "resto": "Baba Bey",
+      "plat": "Kafteji",
+      "prix": 10.5,
+      "frais": 0.86,
+      "reduc": 0.49,
+      "paye": 0,
+      "creditUtilise": 0,
+      "payeur": ""
     }
   ],
   "participants": [
