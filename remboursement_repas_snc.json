@@ -2997,7 +2997,7 @@
       "payeur": ""
     },
     {
-      "id": "my00j0nj472ka",
+      "id": "my1emjs5xcf7z",
       "date": "2026-12-23",
       "nom": "Sébastien",
       "resto": "Baba Bey",
@@ -3005,10 +3005,10 @@
       "prix": 12.5,
       "frais": 0.86,
       "reduc": 0.49,
-      "paye": 11.99,
-      "creditUtilise": 0.88,
+      "paye": 12.87,
+      "creditUtilise": 0,
       "payeur": "",
-      "payeManual": 11.99
+      "payeManual": 12.87
     },
     {
       "id": "my00j0njrs25m",
