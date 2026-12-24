@@ -3005,9 +3005,10 @@
       "prix": 12.5,
       "frais": 0.86,
       "reduc": 0.49,
-      "paye": 0,
+      "paye": 11.99,
       "creditUtilise": 0.88,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 11.99
     },
     {
       "id": "my00j0njrs25m",
