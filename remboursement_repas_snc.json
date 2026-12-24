@@ -2992,9 +2992,10 @@
       "prix": 12.5,
       "frais": 0.86,
       "reduc": 0.49,
-      "paye": 0,
+      "paye": 12.87,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 12.87
     },
     {
       "id": "my1emjs5xcf7z",
@@ -3072,9 +3073,10 @@
       "prix": 8.25,
       "frais": 1.69,
       "reduc": 0.58,
-      "paye": 0,
+      "paye": 9.36,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 9.36
     },
     {
       "id": "my1elq3hynvbu",
@@ -3098,9 +3100,10 @@
       "prix": 5,
       "frais": 1.69,
       "reduc": 0.58,
-      "paye": 0,
+      "paye": 6.11,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 6.11
     },
     {
       "id": "my1elq3hu1enb",
@@ -3111,9 +3114,10 @@
       "prix": 5,
       "frais": 1.69,
       "reduc": 0.58,
-      "paye": 0,
+      "paye": 6.11,
       "creditUtilise": 0,
-      "payeur": ""
+      "payeur": "",
+      "payeManual": 6.11
     }
   ],
   "participants": [
